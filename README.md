@@ -293,3 +293,12 @@ This project is for educational and demonstration purposes. Review the [model li
   - `GET /api/aegis-burn/export`: Export downloadable CSV, Excel, or JSON predictions.
   - `GET /api/aegis-burn/report`: Structured audit report.
   - `GET /api/aegis-burn/history`: Historical analysis runs.
+---
+
+## Team Members
+
+| Name | Role | GitHub |
+| :--- | :--- | :--- |
+| Venkata Srujith Bellamkonda | Contributor | [@Bvs2006](https://github.com/Bvs2006) |
+| Mohan Venkata Nikhil Appari | Project Lead / Contributor | [@nikhilappari](https://github.com/nikhilappari) |
+| Yala Sai Naidu | Contributor | [@sainaiduyalla](https://github.com/sainaiduyalla) |
